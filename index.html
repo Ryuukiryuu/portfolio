@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wahyu Andika — Building Ideas Into Digital Experiences</title>
+<meta name="description" content="Portfolio of Wahyu Andika, an Informatics Engineering student passionate about AI, software development, and technology-driven innovation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0F19;--bg2:#111827;--card:rgba(255,255,255,.04);--bd:rgba(148,163,184,.16);--tx:#F8FAFC;--mu:#94A3B8;--pr:#3B82F6;--pr2:#60A5FA;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="light"]{--bg:#EFF2F7;--bg2:#E3E9F2;--card:rgba(255,255,255,.72);--bd:rgba(51,65,85,.18);--tx:#1E293B;--mu:#475569;--pr:#2563EB;--pr2:#1D4ED8;color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.7 Inter,system-ui,sans-serif;overflow-x:hidden;transition:background .3s,color .3s}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.1;margin:0;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:110px 0;position:relative}
+.eyebrow{color:var(--pr2);font:500 13px/1 "Space Grotesk",sans-serif;letter-spacing:.18em;text-transform:uppercase;margin-bottom:16px;display:block}
+h2{font-size:clamp(30px,5vw,48px);margin-bottom:28px}
+p{color:var(--mu);margin:0 0 16px}
+.glow{position:fixed;width:420px;height:420px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(59,130,246,.16),transparent 65%);transform:translate(-50%,-50%);z-index:0;left:-999px;top:-999px}
+main,footer,nav{position:relative;z-index:1}
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 72%,transparent);border-bottom:1px solid var(--bd)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:700 18px "Space Grotesk",sans-serif}.logo b{color:var(--pr2)}
+.links{display:flex;gap:6px;align-items:center}
+.links a{padding:8px 12px;border-radius:8px;font-size:14px;color:var(--mu);position:relative;transition:color .2s}
+.links a:hover,.links a.on{color:var(--tx)}
+.links a.on::after{content:"";position:absolute;left:12px;right:12px;bottom:2px;height:2px;border-radius:2px;background:var(--pr)}
+.ib{width:38px;height:38px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer;display:grid;place-items:center;font-size:16px;font-family:inherit}
+#theme{width:auto;padding:0 14px;font-size:13px;font-weight:500}
+.burger{display:none}
+@media(max-width:800px){.burger{display:grid}.links{position:fixed;top:calc(64px + env(safe-area-inset-top,0px));left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg);padding:12px 24px 20px;border-bottom:1px solid var(--bd);transform:translateY(-130%);transition:transform .3s;z-index:-1}.links.open{transform:none}.links a{padding:12px 8px}.links a.on::after{display:none}}
+.hero{min-height:100svh;display:flex;align-items:center;padding:120px 0 80px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:640px;height:640px;background:conic-gradient(from 0deg,#3B82F6,#6366F1,#06B6D4,#3B82F6);filter:blur(130px);opacity:.22;border-radius:50%;animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hg{display:grid;grid-template-columns:1.3fr .7fr;gap:48px;align-items:center;position:relative}
+.chip{display:inline-flex;gap:8px;align-items:center;padding:6px 14px;border:1px solid var(--bd);border-radius:99px;background:var(--card);font-size:13px;color:var(--mu);margin-bottom:24px}
+.dot{width:8px;height:8px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 4px rgba(34,197,94,.18)}
+.hero h1{font-size:clamp(44px,9vw,92px);font-weight:700}
+.grad{background:linear-gradient(110deg,var(--pr2),#818CF8,#22D3EE,var(--pr2));background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gs 7s ease infinite}
+@keyframes gs{50%{background-position:100% 0}}
+.tag{font:500 clamp(20px,3vw,28px)/1.3 "Space Grotesk",sans-serif;margin:20px 0 14px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{padding:13px 24px;border-radius:12px;font-weight:600;font-size:15px;border:1px solid var(--bd);cursor:pointer;color:var(--tx);background:var(--card);transition:transform .2s,box-shadow .2s;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--pr);border-color:var(--pr);color:#fff;box-shadow:0 8px 28px -8px var(--pr)}
+.meta{display:flex;gap:20px;flex-wrap:wrap;margin-top:28px;font-size:14px;color:var(--mu)}
+.photo{aspect-ratio:4/5;border-radius:24px;border:1px solid var(--bd);background:linear-gradient(160deg,var(--bg2),var(--card));display:grid;place-items:center;text-align:center;color:var(--mu);font-size:13px;position:relative;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.photo span{font:700 64px "Space Grotesk",sans-serif;color:var(--pr2);display:block}
+@media(max-width:800px){.hg{grid-template-columns:1fr}.photo{max-width:280px;order:-1}}
+.glass{background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:26px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .3s,border-color .3s}
+.glass:hover{transform:translateY(-4px);border-color:var(--pr)}
+.grid{display:grid;gap:18px}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:800px){.g2,.g3{grid-template-columns:1fr}}
+@media(min-width:801px) and (max-width:1000px){.g3{grid-template-columns:repeat(2,1fr)}}
+.info div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--bd);font-size:15px}
+.info div:last-child{border:0}.info span{color:var(--mu)}.info b{font-weight:500;text-align:right}
+h3{font-size:19px;margin-bottom:10px}
+.sk{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border:1px solid var(--bd);border-radius:14px;background:var(--card);font-weight:500}
+.lv{font-size:12px;padding:3px 10px;border-radius:99px;background:rgba(59,130,246,.14);color:var(--pr2)}
+.sub{margin:32px 0 14px;font:500 15px "Space Grotesk",sans-serif;color:var(--mu)}
+.tg{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 16px}
+.tg i{font-style:normal;font-size:12px;padding:3px 10px;border:1px solid var(--bd);border-radius:99px;color:var(--mu)}
+.th{height:140px;border-radius:12px;margin-bottom:18px;background:linear-gradient(135deg,rgba(59,130,246,.3),rgba(99,102,241,.12));display:grid;place-items:center;font:700 13px "Space Grotesk",sans-serif;color:var(--pr2);letter-spacing:.1em}
+.st{font-size:12px;color:#F59E0B}
+.pl{display:flex;gap:10px;margin-top:6px}.pl a{font-size:14px;color:var(--pr2);padding:4px 0}
+.tl{position:relative;padding-left:32px;border-left:1px solid var(--bd);margin-left:6px}
+.tl>div{position:relative;margin-bottom:34px}
+.tl>div::before{content:"";position:absolute;left:-39px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:2px solid var(--pr)}
+.tl small{color:var(--pr2);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.vis{margin-top:36px;padding:34px;border-radius:24px;border:1px solid var(--bd);background:linear-gradient(135deg,rgba(59,130,246,.12),transparent);font:500 clamp(20px,3vw,30px)/1.35 "Space Grotesk",sans-serif}
+form{display:grid;gap:14px}
+label{font-size:13px;color:var(--mu);display:block;margin-bottom:6px}
+input,textarea{width:100%;padding:13px 15px;border-radius:12px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit;font-size:15px}
+input:focus,textarea:focus{outline:2px solid var(--pr);outline-offset:1px}
+.err{color:#F87171;font-size:12px;min-height:16px;display:block;margin-top:4px}
+#fs{font-size:14px;color:var(--pr2);min-height:20px}
+.cl a{display:flex;justify-content:space-between;padding:14px 18px;border:1px solid var(--bd);border-radius:14px;margin-bottom:10px;background:var(--card);transition:border-color .2s}
+.cl a:hover{border-color:var(--pr)}.cl span{color:var(--mu);font-size:14px}
+footer{border-top:1px solid var(--bd);padding:36px 0;text-align:center;font-size:14px;color:var(--mu)}
+footer p{margin:4px 0}
+#adm{display:inline-block;margin-top:10px;font-size:13px;color:var(--mu);opacity:.7}
+#adm:hover{opacity:1;color:var(--tx)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+.glass{position:relative}
+body.ed [data-p],body.ed [data-e]{outline:1px dashed var(--pr2);outline-offset:3px;cursor:text;border-radius:4px}
+body.ed [data-p]:focus,body.ed [data-e]:focus{outline:2px solid var(--pr);background:rgba(59,130,246,.1)}
+#bar{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;display:none;gap:8px;flex-wrap:wrap;justify-content:flex-end;max-width:calc(100% - 32px)}
+#bar .btn{padding:10px 16px;font-size:14px;background:var(--bg2);box-shadow:0 8px 30px rgba(0,0,0,.35)}
+#bar .btn.p{background:var(--pr)}
+#bar .eo,.x{display:none}
+body.ed #bar .eo{display:inline-block}body.ed #bEdit{display:none}
+.x{position:absolute;top:10px;right:10px;width:28px;height:28px;border-radius:8px;border:1px solid var(--bd);background:var(--bg2);color:#F87171;cursor:pointer;z-index:2}
+body.ed .x{display:block}
+.th{overflow:hidden;position:relative;cursor:pointer}
+.th img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.th:hover img{transform:scale(1.05)}
+.th em{position:absolute;right:8px;bottom:8px;font-style:normal;font-size:11px;padding:2px 8px;border-radius:99px;background:rgba(0,0,0,.65);color:#fff}
+#cgrid .th{height:190px}#cgrid .th img{object-fit:contain;background:#fff}
+.eo2{display:none;margin-top:12px;padding:8px 12px;font-size:13px}
+body.ed .eo2{display:inline-block}
+#lb{position:fixed;inset:0;z-index:80;background:rgba(2,6,23,.92);display:flex;align-items:center;justify-content:center;padding:24px}
+#lb[hidden]{display:none}
+#lb img{max-width:min(92vw,1100px);max-height:80vh;border-radius:12px;object-fit:contain;background:#fff}
+#lb button{position:absolute;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);color:#fff;font-size:24px;cursor:pointer;line-height:1}
+#lbx{top:calc(16px + env(safe-area-inset-top,0px));right:16px}#lbp{left:16px;top:50%}#lbn{right:16px;top:50%}
+#lbc{position:absolute;bottom:calc(20px + env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;color:#CBD5E1;margin:0;font-size:14px}
+#lg{position:fixed;inset:0;z-index:90;background:rgba(2,6,23,.8);display:grid;place-items:center;padding:24px}
+#lg[hidden]{display:none}
+.xs{display:none;margin-left:8px;border:0;background:none;color:#F87171;cursor:pointer;font-size:18px;line-height:1}
+body.ed .xs{display:inline-block}
+.pub h3{margin:10px 0 6px}.pub .au{color:var(--tx);font-size:14px}
+@media(max-width:1000px){.links a{padding:8px 8px;font-size:13px}}
+:root[data-theme="light"] .glass{box-shadow:0 1px 2px rgba(15,23,42,.06),0 10px 26px -14px rgba(15,23,42,.18)}
+:root[data-theme="light"] .grad{background-image:linear-gradient(110deg,#1D4ED8,#4338CA,#0E7490,#1D4ED8)}
+:root[data-theme="light"] .hero::before{opacity:.09}
+:root[data-theme="light"] .tag{color:var(--tx)}
+:root[data-theme="light"] .btn:not(.p){background:#fff;border-color:rgba(51,65,85,.22)}
+:root[data-theme="light"] .lv{background:rgba(37,99,235,.12);color:#1D4ED8}
+:root[data-theme="light"] .glow{display:none}
+:root[data-theme="light"] .th{color:#1D4ED8}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="glow" id="glow" aria-hidden="true"></div>
+<nav aria-label="Main">
+<div class="wrap">
+<a href="#home" class="logo">WA<b>.</b></a>
+<div class="links" id="links">
+<a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#pubs">Writing</a><a href="#certs">Certificates</a><a href="#journey">Journey</a><a href="#vision">Vision</a><a href="#contact">Contact</a>
+</div>
+<div style="display:flex;gap:8px">
+<button class="ib" id="theme" aria-label="Toggle theme">Light</button>
+<button class="ib burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+</div>
+</div>
+</nav>
+
+<main>
+<section class="hero" id="home">
+<div class="wrap hg">
+<div>
+<span class="chip"><i class="dot"></i>Informatics Engineering Student · Indonesia</span>
+<h1 class="grad">WAHYU<br>ANDIKA</h1>
+<p class="tag">Building Ideas Into Digital Experiences.</p>
+<p style="max-width:520px">An Informatics Engineering Student passionate about Artificial Intelligence, Software Development, and Technology-driven Innovation.</p>
+<div class="btns">
+<a class="btn p" href="#projects">Explore My Work</a>
+<a class="btn" href="cv.pdf" download id="cv">Download CV</a>
+</div>
+</div>
+<div class="photo" aria-label="Profile photo placeholder">
+<img id="pimg" alt="Wahyu Andika" src="" hidden>
+<div id="pph"><span>WA</span>Replace with your photo<br>(use Edit, then Photo)</div>
+</div>
+</div>
+</section>
+
+<section id="about"><div class="wrap">
+<div class="grid g2" style="gap:48px;align-items:start">
+<div class="rv">
+<span class="eyebrow">About Me</span>
+<h2>Beyond Technology, Into Possibilities.</h2>
+<p>Saya adalah mahasiswa Teknik Informatika yang memiliki ketertarikan dalam mengeksplorasi teknologi, mengembangkan solusi digital, dan memahami bagaimana inovasi dapat memberikan dampak nyata bagi kehidupan manusia.</p>
+<p>Saya senang mempelajari hal baru, berpikir kritis, memecahkan masalah, serta menggabungkan perspektif teknologi dan bisnis untuk menciptakan peluang.</p>
+</div>
+<div class="glass info rv">
+<div><span>Name</span><b>Wahyu Andika</b></div>
+<div><span>Education</span><b>Informatics Engineering</b></div>
+<div><span>University</span><b>Universitas Pelita Bangsa</b></div>
+<div><span>Interest</span><b>AI, Software Development, Business &amp; Technology</b></div>
+<div><span>Career Interest</span><b>AI Engineer / Software Developer</b></div>
+</div>
+</div></div></section>
+
+<section id="skills"><div class="wrap">
+<span class="eyebrow rv">Skills &amp; Expertise</span>
+<h2 class="rv">Tools I work with.</h2>
+<p class="rv">Levels are placeholders — click Edit, then change them directly.</p>
+<div class="sub">Technical Skills</div>
+<div class="grid g3 rv" id="tech"></div>
+<div class="sub">Areas of Interest</div>
+<div class="grid g3 rv" id="areas"></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<span class="eyebrow rv">Projects &amp; Portfolio</span>
+<h2 class="rv">Selected work.</h2>
+<p class="rv">Placeholder projects — click Edit to rewrite them or add your own.</p>
+<div class="grid g3" id="plist"></div>
+</div></section>
+
+<section id="pubs" hidden><div class="wrap">
+<span class="eyebrow rv">Writing &amp; Publications</span>
+<h2 class="rv">Ideas on paper.</h2>
+<p class="rv">Papers, journals, and technical writing.</p>
+<div class="grid g2" id="wlist"></div>
+</div></section>
+
+<section id="certs" hidden><div class="wrap">
+<span class="eyebrow rv">Certificates</span>
+<h2 class="rv">Proof, not just claims.</h2>
+<p class="rv">Click a certificate to enlarge it, or follow the link to verify it.</p>
+<div class="grid g3" id="cgrid"></div>
+</div></section>
+
+<section id="journey"><div class="wrap">
+<span class="eyebrow rv">Education &amp; Journey</span>
+<h2 class="rv">The path so far.</h2>
+<div class="tl">
+<div class="rv"><small>Education</small><h3>Universitas Pelita Bangsa</h3><p>Program Studi Teknik Informatika.</p></div>
+<div class="rv"><small>Academic Journey</small><h3>Building a core foundation</h3><p>Placeholder — describe your coursework and academic focus.</p></div>
+<div class="rv"><small>Technology Exploration</small><h3>Exploring AI &amp; software</h3><p>Placeholder — describe what you are learning and building.</p></div>
+<div class="rv"><small>Personal Development</small><h3>Continuous learning</h3><p>Placeholder — describe habits, reading, and growth goals.</p></div>
+</div>
+</div></section>
+
+<section id="vision"><div class="wrap">
+<span class="eyebrow rv">Interests &amp; Vision</span>
+<h2 class="rv">Curiosity Drives Innovation.</h2>
+<div class="grid g3 rv" id="ints"></div>
+<div class="vis rv">“To continuously learn, build meaningful solutions, and create opportunities through technology.”</div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<span class="eyebrow rv">Contact</span>
+<h2 class="rv">Let’s Build Something Meaningful.</h2>
+<div class="grid g2" style="gap:40px;align-items:start">
+<div class="cl rv" id="cl"></div>
+<form id="form" class="rv" novalidate>
+<div><label for="n">Name</label><input id="n" name="name" autocomplete="name"><span class="err" data-for="n"></span></div>
+<div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email"><span class="err" data-for="e"></span></div>
+<div><label for="s">Subject</label><input id="s" name="subject"><span class="err" data-for="s"></span></div>
+<div><label for="m">Message</label><textarea id="m" name="message" rows="5"></textarea><span class="err" data-for="m"></span></div>
+<button class="btn p" type="submit">Send Message</button>
+<div id="fs" role="status"></div>
+</form>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<p>Designed &amp; Developed by Wahyu Andika.</p>
+<p>© 2026 Wahyu Andika. All Rights Reserved.</p>
+<div><a id="adm" href="#">Admin</a></div>
+</div></footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Image viewer" hidden><button id="lbx" aria-label="Close">×</button><button id="lbp" aria-label="Previous">‹</button><img id="lbi" alt=""><button id="lbn" aria-label="Next">›</button><p id="lbc"></p></div>
+
+<div id="lg" role="dialog" aria-modal="true" aria-label="Admin sign in" hidden>
+<form id="lgf" class="glass" style="width:min(380px,100%)">
+<h3>Admin sign in</h3>
+<div><label for="le">Email</label><input id="le" type="email" autocomplete="username" required></div>
+<div><label for="lp">Password</label><input id="lp" type="password" autocomplete="current-password" required></div>
+<span class="err" id="lerr" role="alert"></span>
+<button class="btn p" type="submit">Sign in</button>
+<button class="btn" type="button" id="lcx">Cancel</button>
+</form>
+</div>
+
+<div id="bar"><input type="file" id="pf" accept="image/*" hidden><input type="file" id="pf2" accept="image/*" multiple hidden><button class="btn" id="bEdit">Edit</button><button class="btn eo" id="bAdd">+ Project</button><button class="btn eo" id="bAddC">+ Certificate</button><button class="btn eo" id="bAddW">+ Writing</button><button class="btn eo" id="bPhoto">Photo</button><button class="btn eo" id="bCancel">Cancel</button><button class="btn p eo" id="bSave">Save</button></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script>
+/* ===== EDIT ME ===== */
+var SUPABASE_URL="https://sxxlrlcxrllfnkijtpux.supabase.co";   // Dashboard > Project Settings > API > Project URL
+var SUPABASE_KEY="sb_publishable_3Rscpu0YyQcEKckadLkfsw_fAn2AJPO";               // anon / public key ONLY. Never service_role.
+var PHOTO_URL="";
+var CONTACT_EMAIL="you@example.com";
+var CONTACT={Email:["you@example.com","mailto:you@example.com"],LinkedIn:["linkedin.com/in/your-handle","https://linkedin.com/in/your-handle"],GitHub:["github.com/your-handle","https://github.com/your-handle"],Instagram:["@your-handle","https://instagram.com/your-handle"]};
+var SKILLS={
+  tech:[["HTML & CSS","Intermediate"],["JavaScript","Beginner"],["Python","Intermediate"],["PHP","Beginner"],["MySQL","Intermediate"],["Bootstrap","Intermediate"],["Microsoft Office","Advanced"],["Data Management","Intermediate"]],
+  areas:[["Artificial Intelligence","Exploring"],["Prompt Engineering","Exploring"],["Machine Learning","Exploring"],["Web Development","Exploring"],["UI/UX Design","Exploring"],["Digital Business","Exploring"]]
+};
+var PROJECTS=[
+  {n:"Project Title One",d:"Short description of what this project does and the problem it solves.",t:["Tech A","Tech B"],s:"Placeholder",v:"#",g:"#"},
+  {n:"Project Title Two",d:"Short description of what this project does and the problem it solves.",t:["Tech A","Tech B"],s:"Placeholder",v:"#",g:"#"},
+  {n:"Project Title Three",d:"Short description of what this project does and the problem it solves.",t:["Tech A","Tech B"],s:"Placeholder",v:"#",g:"#"}
+];
+var INTERESTS=["Artificial Intelligence","Emerging Technologies","Critical Thinking","Philosophy","Business & Entrepreneurship","Continuous Learning"];
+var BUCKET="portfolio";
+/* ==================== */
+var $=function(s){return document.querySelector(s)};
+function esc(t){var d=document.createElement("div");d.textContent=t;return d.innerHTML}
+
+var sb=(window.supabase&&SUPABASE_URL.indexOf("YOUR-")<0)?window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY):null;
+var T={},CERTS=[],PUBS=[];
+CONTACT_EMAIL=CONTACT.Email[0];
+function ea(t){return esc(t).replace(/"/g,"&quot;")}
+function sh(u){return ea(/^(https:\/\/|mailto:|#)/.test(u)?u:"#")}
+function gs(u){return /^(data:image\/(jpeg|png|webp);base64,|https:\/\/[a-z0-9-]+\.supabase\.co\/storage\/v1\/object\/public\/portfolio\/)/.test(u||"")?u:""}
+function P(p,t,c){return '<span'+(c?' class="'+c+'"':'')+' data-p="'+p+'">'+esc(t)+'</span>'}
+function R(){return{SKILLS:SKILLS,PROJECTS:PROJECTS,INTERESTS:INTERESTS,CONTACT:CONTACT,CERTS:CERTS,PUBS:PUBS}}
+function getP(p){var a=p.split("."),o=R()[a[0]];for(var i=1;i<a.length;i++)o=o[a[i]];return o}
+function setP(p,v){var a=p.split(".");getP(a.slice(0,-1).join("."))[a[a.length-1]]=v;if(p==="CONTACT.Email.0"){CONTACT.Email[1]="mailto:"+v;CONTACT_EMAIL=v}}
+function mark(){var on=document.body.classList.contains("ed");document.querySelectorAll("[data-p],[data-e]").forEach(function(el){if(on){el.contentEditable="plaintext-only";if(el.contentEditable!=="plaintext-only")el.contentEditable="true"}else el.removeAttribute("contenteditable")})}
+function rs(){["tech","areas"].forEach(function(k){$("#"+k).innerHTML=SKILLS[k].map(function(x,i){return '<div class="sk">'+P("SKILLS."+k+"."+i+".0",x[0])+P("SKILLS."+k+"."+i+".1",x[1],"lv")+'<button class="xs" data-dels="'+k+':'+i+'" aria-label="Remove skill">×</button></div>'}).join("")+'<button class="btn eo2" data-adds="'+k+'">+ Skill</button>'});mark()}
+function rp(){$("#plist").innerHTML=PROJECTS.map(function(p,i){var b="PROJECTS."+i+".";return '<article class="glass rv in"><button class="x" data-del="'+i+'" aria-label="Remove project">×</button>'+thm(p,i)+'<span class="st">● '+P(b+"s",p.s)+'</span><h3>'+P(b+"n",p.n)+'</h3><p>'+P(b+"d",p.d)+'</p><div class="tg">'+p.t.map(function(t,j){return '<i data-p="'+b+'t.'+j+'">'+esc(t)+'</i>'}).join("")+'</div><div class="pl"><a data-h="'+b+'v" href="'+sh(p.v)+'">View Project →</a><a data-h="'+b+'g" href="'+sh(p.g)+'">Source Code</a></div><button class="btn eo2" data-addph="'+i+'">Add photos</button> <button class="btn eo2" data-clrph="'+i+'">Clear photos</button></article>'}).join("");mark()}
+function ri(){$("#ints").innerHTML=INTERESTS.map(function(t,i){return '<div class="glass" style="font-weight:500">'+P("INTERESTS."+i,t)+'</div>'}).join("");mark()}
+function rc(){$("#cl").innerHTML=Object.keys(CONTACT).map(function(k){return '<a data-h="CONTACT.'+k+'.1" href="'+sh(CONTACT[k][1])+'" target="_blank" rel="noopener">'+k+P("CONTACT."+k+".0",CONTACT[k][0])+'</a>'}).join("");mark()}
+function thm(p,i){var g=p.gal||[],s=gs(g[0]);return '<div class="th" data-gal="'+i+'">'+(s?'<img src="'+ea(s)+'" alt="'+ea(p.n)+'" loading="lazy">'+(g.length>1?'<em>'+g.length+' photos</em>':''):'THUMBNAIL')+'</div>'}
+function rcert(){
+  var ed=document.body.classList.contains("ed"),h=!CERTS.length&&!ed;
+  $("#certs").hidden=h;$('.links a[href="#certs"]').hidden=h;
+  $("#cgrid").innerHTML=CERTS.length?CERTS.map(function(c,i){var b="CERTS."+i+".",s=gs(c.img);return '<article class="glass rv in"><button class="x" data-delc="'+i+'" aria-label="Remove certificate">×</button><div class="th" data-cimg="'+i+'">'+(s?'<img src="'+ea(s)+'" alt="'+ea(c.t)+'" loading="lazy">':'NO IMAGE')+'</div><h3>'+P(b+"t",c.t)+'</h3><p>'+P(b+"i",c.i)+' · '+P(b+"y",c.y)+'</p><div class="pl"><a data-h="'+b+'u" href="'+sh(c.u)+'" target="_blank" rel="noopener">Verify credential →</a></div><button class="btn eo2" data-addc="'+i+'">Upload image</button></article>'}).join(""):'<div class="glass" style="grid-column:1/-1;text-align:center">No certificates yet — use “+ Certificate”.</div>';
+  mark();
+}
+function rpub(){
+  var ed=document.body.classList.contains("ed"),h=!PUBS.length&&!ed;
+  $("#pubs").hidden=h;$('.links a[href="#pubs"]').hidden=h;
+  $("#wlist").innerHTML=PUBS.length?PUBS.map(function(x,i){var b="PUBS."+i+".";return '<article class="glass rv in pub"><button class="x" data-delp="'+i+'" aria-label="Remove">×</button><span class="st">'+P(b+"s",x.s)+' · '+P(b+"y",x.y)+'</span><h3>'+P(b+"t",x.t)+'</h3><p class="au">'+P(b+"a",x.a)+'</p><p>'+P(b+"v",x.v)+'</p><p>'+P(b+"ab",x.ab)+'</p><div class="pl"><a data-h="'+b+'u" href="'+sh(x.u)+'" target="_blank" rel="noopener">Read paper →</a></div></article>'}).join(""):'<div class="glass" style="grid-column:1/-1;text-align:center">No publications yet — use “+ Writing”.</div>';
+  mark();
+}
+
+// stable text keys (index-based: keep the HTML structure unchanged once content is saved)
+[].filter.call(document.querySelectorAll("h2,.tag,.hero p,#about p,.tl h3,.tl p,.tl small,.vis,.info b,.info span,.eyebrow,.sub,#skills>.wrap>p,#projects>.wrap>p,footer p"),function(el){return !el.closest("#certs,#pubs")}).forEach(function(el,i){el.setAttribute("data-e",i)});
+document.querySelectorAll("#certs .eyebrow,#certs h2,#certs>.wrap>p").forEach(function(el,i){el.setAttribute("data-e","c"+i)});
+document.querySelectorAll("#pubs .eyebrow,#pubs h2,#pubs>.wrap>p").forEach(function(el,i){el.setAttribute("data-e","w"+i)});
+
+function applyT(){document.querySelectorAll("[data-e]").forEach(function(el){var k=el.getAttribute("data-e");if(T[k]!==undefined)el.textContent=T[k]})}
+function showPhoto(){var p=gs(PHOTO_URL);if(p){$("#pimg").src=p;$("#pimg").hidden=false;$("#pph").hidden=true}}
+function applyData(d){
+  if(!d||!Object.keys(d).length)return;
+  if(d.PHOTO_URL!==undefined)PHOTO_URL=d.PHOTO_URL;
+  if(d.CONTACT)CONTACT=d.CONTACT;if(d.SKILLS)SKILLS=d.SKILLS;if(d.PROJECTS)PROJECTS=d.PROJECTS;
+  if(d.INTERESTS)INTERESTS=d.INTERESTS;if(d.T)T=d.T;if(d.CERTS)CERTS=d.CERTS;if(d.PUBS)PUBS=d.PUBS;
+  CONTACT_EMAIL=CONTACT.Email[0];
+  showPhoto();applyT();rs();rp();ri();rc();rcert();rpub();
+}
+showPhoto();rs();rp();ri();rc();rcert();rpub();
+
+// load saved content from Supabase
+if(sb){sb.from("portfolio").select("data").eq("id",1).maybeSingle().then(function(r){if(r&&r.data)applyData(r.data.data)})}
+
+// inline editing
+document.addEventListener("input",function(e){var t=e.target.closest&&e.target.closest("[data-p],[data-e]");if(!t)return;if(t.dataset.p)setP(t.dataset.p,t.textContent);else T[t.dataset.e]=t.textContent});
+document.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.closest&&e.target.closest("[data-p]")){e.preventDefault();e.target.blur()}});
+document.addEventListener("click",function(e){
+  if(!document.body.classList.contains("ed"))return;
+  var d=e.target.closest("[data-del]");
+  if(d){e.preventDefault();if(confirm("Remove this project?")){PROJECTS.splice(+d.dataset.del,1);rp()}return}
+  var a=e.target.closest("a[data-h]");
+  if(a){e.preventDefault();if(!e.target.closest("[data-p]")){var p=a.dataset.h,v=prompt("Edit link URL (https://, mailto: or #):",getP(p));if(v!==null){setP(p,v.trim());a.setAttribute("href",/^(https:\/\/|mailto:|#)/.test(v.trim())?v.trim():"#")}}}
+},true);
+$("#bEdit").onclick=function(){document.body.classList.add("ed");mark();rcert();rpub()};
+$("#bCancel").onclick=function(){location.reload()};
+$("#bAdd").onclick=function(){PROJECTS.push({n:"New Project",d:"Describe the project.",t:["Tech"],s:"In progress",v:"#",g:"#"});rp()};
+$("#bAddC").onclick=function(){CERTS.push({t:"Certificate Title",i:"Issuer",y:"Year",u:"#",img:""});rcert()};
+$("#bAddW").onclick=function(){PUBS.push({t:"Paper title",a:"Author names",v:"Journal / conference / course",y:"Year",s:"Status",ab:"One or two sentences summarising the work.",u:"#"});rpub()};
+$("#bPhoto").onclick=function(){$("#pf").click()};
+
+// image pipeline: resize in canvas, upload to Supabase Storage, keep only the public URL
+function imgData(f,max,q,cb){
+  if(!sb){alert("Supabase belum dikonfigurasi (SUPABASE_URL / SUPABASE_KEY).");return}
+  var im=new Image(),u=URL.createObjectURL(f);
+  im.onerror=function(){URL.revokeObjectURL(u);alert("File bukan gambar yang valid (gunakan JPG/PNG/WebP).")};
+  im.onload=function(){
+    var s=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement("canvas");
+    c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);
+    var x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);
+    URL.revokeObjectURL(u);
+    c.toBlob(async function(bl){
+      if(!bl){alert("Gagal memproses gambar.");return}
+      var path=Date.now()+"-"+Math.random().toString(36).slice(2,8)+".jpg";
+      var r=await sb.storage.from(BUCKET).upload(path,bl,{contentType:"image/jpeg",cacheControl:"31536000"});
+      if(r.error){alert("Upload gagal: "+r.error.message);return}
+      cb(sb.storage.from(BUCKET).getPublicUrl(path).data.publicUrl);
+    },"image/jpeg",q);
+  };
+  im.src=u;
+}
+var tgt=null,LB={l:[],i:0,c:""};
+$("#pf").onchange=function(){var f=this.files[0];this.value="";if(!f)return;imgData(f,720,.82,function(u){PHOTO_URL=u;showPhoto()})};
+$("#pf2").onchange=function(){
+  var fs=[].slice.call(this.files),t=tgt;this.value="";
+  if(!t||!fs.length)return;
+  if(t.k==="c")fs=[fs[0]];
+  var out=[],n=0;
+  fs.forEach(function(f,idx){imgData(f,t.k==="c"?1100:900,.78,function(d){
+    out[idx]=d;
+    if(++n===fs.length){
+      if(t.k==="c"){CERTS[t.i].img=out[0];rcert()}
+      else{var p=PROJECTS[t.i];p.gal=(p.gal||[]).concat(out);rp()}
+    }
+  })});
+};
+document.addEventListener("click",function(e){
+  var t=e.target,b,ed=document.body.classList.contains("ed");
+  if(ed){
+    if(b=t.closest("[data-addph]")){tgt={k:"p",i:+b.dataset.addph};$("#pf2").click();return}
+    if(b=t.closest("[data-clrph]")){if(confirm("Remove all photos of this project?")){PROJECTS[+b.dataset.clrph].gal=[];rp()}return}
+    if(b=t.closest("[data-addc]")){tgt={k:"c",i:+b.dataset.addc};$("#pf2").click();return}
+    if(b=t.closest("[data-delc]")){if(confirm("Remove this certificate?")){CERTS.splice(+b.dataset.delc,1);rcert()}return}
+    if(b=t.closest("[data-delp]")){if(confirm("Remove this entry?")){PUBS.splice(+b.dataset.delp,1);rpub()}return}
+    if(b=t.closest("[data-dels]")){var q=b.dataset.dels.split(":");SKILLS[q[0]].splice(+q[1],1);rs();return}
+    if(b=t.closest("[data-adds]")){SKILLS[b.dataset.adds].push(["New skill","Beginner"]);rs();return}
+  }
+  if(b=t.closest("[data-gal]")){var p=PROJECTS[+b.dataset.gal];openLb(p.gal||[],p.n)}
+  else if(b=t.closest("[data-cimg]")){var c=CERTS[+b.dataset.cimg];openLb([c.img],c.t)}
+});
+
+// lightbox
+function lbShow(){$("#lbi").src=LB.l[LB.i];$("#lbc").textContent=LB.c+(LB.l.length>1?" ("+(LB.i+1)+"/"+LB.l.length+")":"");$("#lbp").hidden=$("#lbn").hidden=LB.l.length<2}
+function openLb(l,c){l=l.map(function(u){return gs(u)}).filter(Boolean);if(!l.length)return;LB={l:l,i:0,c:c||""};lbShow();$("#lb").hidden=false}
+$("#lbx").onclick=function(){$("#lb").hidden=true};
+$("#lbp").onclick=function(){LB.i=(LB.i+LB.l.length-1)%LB.l.length;lbShow()};
+$("#lbn").onclick=function(){LB.i=(LB.i+1)%LB.l.length;lbShow()};
+$("#lb").onclick=function(e){if(e.target===this)this.hidden=true};
+document.addEventListener("keydown",function(e){if($("#lb").hidden)return;if(e.key==="Escape")$("#lb").hidden=true;else if(LB.l.length>1&&e.key==="ArrowLeft")$("#lbp").click();else if(LB.l.length>1&&e.key==="ArrowRight")$("#lbn").click()});
+
+// save to Supabase
+$("#bSave").onclick=async function(){
+  if(!sb){alert("Supabase belum dikonfigurasi.");return}
+  var b=this;b.textContent="Saving...";b.disabled=true;
+  var j={PHOTO_URL:PHOTO_URL,CONTACT:CONTACT,SKILLS:SKILLS,PROJECTS:PROJECTS,INTERESTS:INTERESTS,CERTS:CERTS,PUBS:PUBS,T:T};
+  var r=await sb.from("portfolio").upsert({id:1,data:j,updated_at:new Date().toISOString()});
+  if(r.error){b.textContent="Save";b.disabled=false;alert("Gagal menyimpan: "+r.error.message);return}
+  location.reload();
+};
+
+// admin auth
+function setOwner(on){$("#bar").style.display=on?"flex":"none";$("#adm").textContent=on?"Sign out":"Admin"}
+if(sb){
+  sb.auth.getSession().then(function(r){setOwner(!!(r.data&&r.data.session))});
+  sb.auth.onAuthStateChange(function(_e,s){setOwner(!!s)});
+}
+$("#adm").onclick=async function(e){
+  e.preventDefault();
+  if(!sb){alert("Supabase belum dikonfigurasi (SUPABASE_URL / SUPABASE_KEY).");return}
+  var s=await sb.auth.getSession();
+  if(s.data&&s.data.session){await sb.auth.signOut();location.reload();return}
+  $("#lerr").textContent="";$("#lg").hidden=false;$("#le").focus();
+};
+$("#lcx").onclick=function(){$("#lg").hidden=true};
+$("#lgf").onsubmit=async function(e){
+  e.preventDefault();
+  var r=await sb.auth.signInWithPassword({email:$("#le").value.trim(),password:$("#lp").value});
+  if(r.error){$("#lerr").textContent=r.error.message;return}
+  $("#lg").hidden=true;$("#lp").value="";setOwner(true);
+};
+
+// theme
+var root=document.documentElement,tb=$("#theme");
+function setTheme(t){root.setAttribute("data-theme",t);tb.textContent=t==="dark"?"Light":"Dark";try{localStorage.setItem("theme",t)}catch(e){}}
+var saved=null;try{saved=localStorage.getItem("theme")}catch(e){}
+setTheme(saved||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));
+tb.onclick=function(){setTheme(root.getAttribute("data-theme")==="dark"?"light":"dark")};
+
+// mobile nav
+var lk=$("#links"),bg=$("#burger");
+bg.onclick=function(){var o=lk.classList.toggle("open");bg.setAttribute("aria-expanded",o)};
+lk.addEventListener("click",function(e){if(e.target.tagName==="A"){lk.classList.remove("open");bg.setAttribute("aria-expanded",false)}});
+
+// scroll reveal + active nav
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
+var links=[].slice.call(lk.querySelectorAll("a"));
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id)})}})},{rootMargin:"-45% 0px -50% 0px"});
+document.querySelectorAll("section[id]").forEach(function(s){so.observe(s)});
+
+// cursor glow (fine pointers only)
+if(matchMedia("(pointer:fine)").matches){var g=$("#glow");addEventListener("pointermove",function(e){g.style.left=e.clientX+"px";g.style.top=e.clientY+"px"},{passive:true})}else{$("#glow").remove()}
+
+// CV button: warn if file missing
+$("#cv").addEventListener("click",function(e){
+  e.preventDefault();
+  fetch("cv.pdf",{method:"HEAD"}).then(function(r){if(r.ok){var a=document.createElement("a");a.href="cv.pdf";a.download="Wahyu-Andika-CV.pdf";a.click()}else throw 0}).catch(function(){alert("CV belum diunggah. Taruh file cv.pdf di folder yang sama, atau ubah href tombol ini.")});
+});
+
+// contact form: validation + mailto delivery
+var f=$("#form");
+function setErr(id,msg){document.querySelector('[data-for="'+id+'"]').textContent=msg;return !msg}
+f.addEventListener("submit",function(e){
+  e.preventDefault();
+  var n=$("#n").value.trim(),em=$("#e").value.trim(),s=$("#s").value.trim(),m=$("#m").value.trim();
+  var ok=[
+    setErr("n",n.length<2?"Name is required (min. 2 characters).":""),
+    setErr("e",/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)?"":"Enter a valid email address."),
+    setErr("s",s.length<3?"Subject is required (min. 3 characters).":""),
+    setErr("m",m.length<10?"Message must be at least 10 characters.":"")
+  ].every(Boolean);
+  if(!ok){$("#fs").textContent="";return}
+  var body="From: "+n+" <"+em+">\n\n"+m;
+  location.href="mailto:"+encodeURIComponent(CONTACT_EMAIL).replace("%40","@")+"?subject="+encodeURIComponent(s)+"&body="+encodeURIComponent(body);
+  $("#fs").textContent="Opening your email app to send the message…";
+  f.reset();
+});
+</script>
+</body>
+</html>
